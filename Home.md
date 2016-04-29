@@ -1,4 +1,4 @@
-Welcome to the projeto-dsoft wiki!
+**'Guitar Hero' - Projeto D-soft**
 
 Nosso projeto consiste em um jogo, que será feito usando pygame, cujo objetivo é acompanhar as notas musicais (botões) que aparecem na tela e tentar clicar em seus respectivos eixos no momento correto. Basicamente, tentaremos criar um guitar hero na versão pygame.
 O jogo funcionará da seguinte maneira: os botões correspondentes às notas "descerão" na tela até que entrem numa faixa de espaço determinada para que o jogador tente apertar a tecla correspondente àquela nota simultaneamente. Se a tecla for apertada na faixa de tempo correta, um ponto será ganho pelo jogador. Caso o jogador erre, nenhum ponto será computado.
