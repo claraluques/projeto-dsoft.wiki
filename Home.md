@@ -14,7 +14,9 @@ Tela do jogo:
 
  
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/140649491@N04/27317466691/in/dateposted-public/" title="guitar_icon_black"><img src="https://c4.staticflickr.com/8/7287/27317466691_a69b40ef41_t.jpg" width="64" height="64" alt="guitar_icon_black"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
 GuitarPixel
+
 MANUAL
 
 
@@ -38,9 +40,13 @@ PEDRO CERVERA MARTINS GARCIA
 	Escolha então qual música gostaria de tocar. Você terá 4 opções, listadas a seguir: 
 
 	Rolling in the Deep, de Adele;
+
 	Figure it out, de Royal Blood;
+
 	House of Gold, de Twenty-One Pilots;
+
 	CliFFs OF Dover, de Eric Johnson.
+
 
 Depois de escolhida a música, você utilizará as teclas Q, W, E, R e T, respectivamente para cada nota musical, como mostrado abaixo:
 
