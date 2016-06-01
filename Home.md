@@ -10,3 +10,48 @@ Tela inicial do jogo:
 Tela do jogo:
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/140749739@N08/26105603183/in/dateposted-public/" title="Tela jogo desoft"><img src="https://farm2.staticflickr.com/1712/26105603183_a2bd660d9f_k.jpg" width="500" height="500" alt="Tela jogo desoft"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+
+ 
+![](https://www.flickr.com/photos/140649491@N04/shares/oqp69w)
+GuitarPixel
+MANUAL
+
+
+
+ELISA MOCHETTI MALZONI
+MARIA CLARA LORENZETTI LUQUES
+PEDRO CERVERA MARTINS GARCIA
+
+
+1 – INTRODUZINDO O JOGO
+
+	O GUITAR PIXEL é o jogo musical do momento. Ele consiste em levar o usuário até os palcos e transformá-lo no mais novo ROCK STAR!
+	Toque os melhores hits e faça parte do mundo musical você também! 
+
+
+2 – COMO JOGAR
+
+	Na tela inicial, pressione espaço para jogar, A para ver o tutorial, ou S para ver os créditos do jogo (nos últimos casos, pressione Z para voltar à tela inicial).
+	Escolha então qual música gostaria de tocar. Você terá 4 opções, listadas a seguir: 
+
+	Rolling in the Deep, de Adele;
+	Figure it out, de Royal Blood;
+	House of Gold, de Twenty-One Pilots;
+	CliFFs OF Dover, de Eric Johnson.
+
+Depois de escolhida a música, você utilizará as teclas Q, W, E, R e T, respectivamente para cada nota musical, como mostrado abaixo:
+
+ 
+
+Pressione as respectivas teclas quando a nota passar pelos espaços determinados, e marque pontos de acordo com sua habilidade e precisão!
+
+ 
+
+Após o término da música, confira seu score e decida se quer jogar novamente para se tornar um Rock Star ainda mais experiente!
+
+3 – CREDITOS
+
+	Nós, Elisa, Clara e Pedro, criadores do maravilhoso jogo aqui apresentado e também músicos profissionais, gostaríamos de agradecer o interesse e também incentivá-lo a jogar, pois o jogo tá doidemais, e é um pouco (só um pouquinho mesmo) inspirado naquele jogo Guitar Hero, conhece? Muito obrigado!
+
+
