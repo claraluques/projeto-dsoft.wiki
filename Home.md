@@ -15,9 +15,9 @@ Tela do jogo:
  
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/140649491@N04/27317466691/in/dateposted-public/" title="guitar_icon_black"><img src="https://c4.staticflickr.com/8/7287/27317466691_a69b40ef41_t.jpg" width="64" height="64" alt="guitar_icon_black"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-GuitarPixel
+**GuitarPixel**
 
-MANUAL
+MANUAL (também disponível em pdf no arquivo Manualpdf.pdf)
 
 
 
