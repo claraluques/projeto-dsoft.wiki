@@ -13,14 +13,16 @@ Tela do jogo:
 
 
  
-![](https://www.flickr.com/photos/140649491@N04/shares/oqp69w)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/140649491@N04/27317466691/in/dateposted-public/" title="guitar_icon_black"><img src="https://c4.staticflickr.com/8/7287/27317466691_a69b40ef41_t.jpg" width="64" height="64" alt="guitar_icon_black"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 GuitarPixel
 MANUAL
 
 
 
 ELISA MOCHETTI MALZONI
+
 MARIA CLARA LORENZETTI LUQUES
+
 PEDRO CERVERA MARTINS GARCIA
 
 
@@ -42,16 +44,15 @@ PEDRO CERVERA MARTINS GARCIA
 
 Depois de escolhida a música, você utilizará as teclas Q, W, E, R e T, respectivamente para cada nota musical, como mostrado abaixo:
 
- 
+ <a data-flickr-embed="true"  href="https://www.flickr.com/photos/140649491@N04/27355047186/in/dateposted-public/" title="GUITARRA MANUAL"><img src="https://c3.staticflickr.com/8/7611/27355047186_532a8f4cd2_t.jpg" width="100" height="77" alt="GUITARRA MANUAL"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 Pressione as respectivas teclas quando a nota passar pelos espaços determinados, e marque pontos de acordo com sua habilidade e precisão!
 
- 
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/140649491@N04/27290472362/in/dateposted-public/" title="guit2"><img src="https://c3.staticflickr.com/8/7722/27290472362_52280ae002_t.jpg" width="100" height="64" alt="guit2"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script> 
 
 Após o término da música, confira seu score e decida se quer jogar novamente para se tornar um Rock Star ainda mais experiente!
 
 3 – CREDITOS
 
 	Nós, Elisa, Clara e Pedro, criadores do maravilhoso jogo aqui apresentado e também músicos profissionais, gostaríamos de agradecer o interesse e também incentivá-lo a jogar, pois o jogo tá doidemais, e é um pouco (só um pouquinho mesmo) inspirado naquele jogo Guitar Hero, conhece? Muito obrigado!
-
 
